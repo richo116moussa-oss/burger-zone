@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Burger Zone | Crafted to Perfection</title>
+    <meta name="description" content="High-end, ultra-modern burger joint. Crafted to Perfection. Order now via WhatsApp.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Header -->
+    <header class="sticky-header" id="header">
+        <div class="header-content">
+            <div class="logo-minimized">
+                <!-- Using text as fallback, user can replace with an actual small logo image -->
+                <span>BURGER ZONE</span>
+            </div>
+            <a href="https://wa.me/96176377500" class="header-whatsapp-btn pulsing-btn" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-whatsapp"></i> Order
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <!-- Main Logo: Replace src with actual logo file if available -->
+            <div class="main-logo-container">
+                <div class="logo-glow"></div>
+                <img src="./logo.jpg" alt="Burger Zone - Crafted Burgers" class="main-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <div class="fallback-logo" style="display: none;">
+                    <h1>BURGER ZONE</h1>
+                    <p>CRAFTED BURGERS</p>
+                </div>
+            </div>
+            <h2 class="tagline">Crafted to Perfection</h2>
+            <div class="hero-ctas">
+                <a href="https://wa.me/96176377500" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                </a>
+                <a href="https://www.instagram.com/burgerzonelb?igsh=MTN5cnBqdnQzMXZ2cA==" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-instagram"></i> View Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Navigation (Sticky) -->
+    <nav class="category-nav" id="category-nav">
+        <ul class="nav-list">
+            <li><a href="#beef" class="active">🔥 Beef Burgers</a></li>
+            <li><a href="#chicken">🍗 Chicken Burgers</a></li>
+            <li><a href="#addons">➕ Add-Ons</a></li>
+            <li><a href="#fish-veg">🐟 Vegetarian & Fish</a></li>
+            <li><a href="#express">📦 Express Zone</a></li>
+            <li><a href="#kids">🧒 Kids Zone</a></li>
+            <li><a href="#starters">🍟 Sidez & Starters</a></li>
+            <li><a href="#drinks-dips">🥤 Drinks & Dips</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Menu Feed -->
+    <main class="menu-feed">
+
+        <!-- BEEF BURGERS -->
+        <section id="beef" class="menu-section">
+            <h3 class="section-title">BEEF BURGERS</h3>
+            <div class="cards-container">
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Z Burger</h4>
+                        <span class="item-price">6,99$</span>
+                    </div>
+                    <p class="item-desc">Grilled patty, lettuce, tomato, onion, pickles & Z sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Z Cheese Burger</h4>
+                        <span class="item-price">7,99$</span>
+                    </div>
+                    <p class="item-desc">Grilled patty, cheddar cheese, lettuce, tomato, onion, pickles & Z sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Swiss Hammer</h4>
+                        <span class="item-price">8,49$</span>
+                    </div>
+                    <p class="item-desc">Grilled patty, Swiss cheese, mushroom, lettuce, pickles & Z sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Engineer's Choice</h4>
+                        <span class="item-price">8,99$</span>
+                    </div>
+                    <p class="item-desc">Grilled patty, cheddar cheese, bacon, pickles, mayo & sweet BBQ sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Cheddar Bomb</h4>
+                        <span class="item-price">9,49$</span>
+                    </div>
+                    <p class="item-desc">Grilled patty, Cheddar patty, lettuce, tomato, onion, pickles & Z sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">American Muscle</h4>
+                        <span class="item-price">9,79$</span>
+                    </div>
+                    <p class="item-desc">Grilled patty, cheddar cheese, bacon, egg, lettuce, onion, pickles & Z sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">BBQ Fuel</h4>
+                        <span class="item-price">8,99$</span>
+                    </div>
+                    <p class="item-desc">Grilled patty, bacon, lettuce, onion, pickles, Z sauce & BBQ sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Mac and Cheese</h4>
+                        <span class="item-price">8,49$</span>
+                    </div>
+                    <p class="item-desc">Grilled patty topped with Mac & Cheese</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Lightweight</h4>
+                        <span class="item-price">8,49$</span>
+                    </div>
+                    <p class="item-desc">Light bun, low fat grilled patty, lettuce, tomato, onion, pickles & mayo</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHICKEN BURGERS -->
+        <section id="chicken" class="menu-section">
+            <h3 class="section-title">CHICKEN BURGERS</h3>
+            <div class="cards-container">
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Z Chicken Burger</h4>
+                        <span class="item-price">6,99$</span>
+                    </div>
+                    <p class="item-desc">Grilled chicken patty, lettuce, tomato, onion, pickles & Z sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Z Chicken Cheese Burger</h4>
+                        <span class="item-price">7,99$</span>
+                    </div>
+                    <p class="item-desc">Grilled chicken patty, cheddar cheese, lettuce, tomato, onion, pickles & Z sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Z Builder</h4>
+                        <span class="item-price">7,50$</span>
+                    </div>
+                    <p class="item-desc">Grilled chicken breast, lettuce, tomato, onion, pickles & Z sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Swiss Hammer Chicken</h4>
+                        <span class="item-price">8,49$</span>
+                    </div>
+                    <p class="item-desc">Grilled chicken patty, Swiss cheese, mushroom, lettuce, pickles & Z sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Z Honey Mustard</h4>
+                        <span class="item-price">8,49$</span>
+                    </div>
+                    <p class="item-desc">Fried chicken, lettuce, tomato, onion, pickles & honey mustard sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Chicken Crispy Burger</h4>
+                        <span class="item-price">8,99$</span>
+                    </div>
+                    <p class="item-desc">Fried chicken, Swiss cheese, bacon, lettuce, tomato, onion, pickles & spicy sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Mozzarella Chicken Burger</h4>
+                        <span class="item-price">9,49$</span>
+                    </div>
+                    <p class="item-desc">Grilled chicken patty, mozzarella patty, lettuce, tomato, onion, pickles & sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Lightweight Chicken</h4>
+                        <span class="item-price">8,49$</span>
+                    </div>
+                    <p class="item-desc">Light bun, low fat grilled chicken patty, lettuce, tomato, onion, pickles & mayo</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ADD-ONS / MODIFIERS -->
+        <section id="addons" class="menu-section addons-section">
+            <div class="cards-container grid-2-col">
+                <div class="menu-card reveal addon-card">
+                    <h4 class="addon-title">DOUBLE IT!</h4>
+                    <ul class="addon-list">
+                        <li><span>Beef Patty</span> <span class="item-price">2,10$</span></li>
+                        <li><span>Chicken Patty</span> <span class="item-price">2,10$</span></li>
+                        <li><span>Mozzarella Patty</span> <span class="item-price">2,50$</span></li>
+                        <li><span>Cheddar Patty</span> <span class="item-price">2,50$</span></li>
+                    </ul>
+                </div>
+                <div class="menu-card reveal addon-card">
+                    <h4 class="addon-title">ELEVATE IT!</h4>
+                    <ul class="addon-list">
+                        <li><span>Mushroom</span> <span class="item-price">1,49$</span></li>
+                        <li><span>Jalapeno</span> <span class="item-price">0,60$</span></li>
+                        <li><span>Egg</span> <span class="item-price">0,50$</span></li>
+                        <li><span>Swiss Cheese</span> <span class="item-price">0,99$</span></li>
+                        <li><span>Cheddar Cheese</span> <span class="item-price">0,99$</span></li>
+                        <li><span>Bacon or Turkey</span> <span class="item-price">1,20$</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FISH & VEGETARIAN BURGERS -->
+        <section id="fish-veg" class="menu-section">
+            <h3 class="section-title">FISH & VEGETARIAN</h3>
+            <div class="cards-container">
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Z Fish Burger</h4>
+                        <span class="item-price">6,99$</span>
+                    </div>
+                    <p class="item-desc">Fish patty, lettuce & tartar sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Z Mozzarella Burger</h4>
+                        <span class="item-price">7,50$</span>
+                    </div>
+                    <p class="item-desc">Mozzarella patty, lettuce, tomato, onion, pickles & Z sauce</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPRESS ZONE -->
+        <section id="express" class="menu-section">
+            <h3 class="section-title">EXPRESS ZONE</h3>
+            <div class="cards-container">
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Express Burger</h4>
+                        <div class="dual-price">
+                            <span class="item-price">Beef: 4,59$</span>
+                            <span class="item-price">Chicken: 4,59$</span>
+                        </div>
+                    </div>
+                    <p class="item-desc">9 cm bun, express grilled beef or chicken patty, pickles & Z sauce</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Express Cheese Burger</h4>
+                        <div class="dual-price">
+                            <span class="item-price">Beef: 4,99$</span>
+                            <span class="item-price">Chicken: 4,99$</span>
+                        </div>
+                    </div>
+                    <p class="item-desc">9 cm bun, express grilled beef or chicken patty, cheddar cheese, pickles & Z sauce</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- KIDS ZONE -->
+        <section id="kids" class="menu-section">
+            <h3 class="section-title">KIDS ZONE</h3>
+            <div class="cards-container">
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Z Beef Meal</h4>
+                        <span class="item-price">5,99$</span>
+                    </div>
+                    <p class="item-desc">Express beef burger, fries, drink</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Z Chicken Meal</h4>
+                        <span class="item-price">5,99$</span>
+                    </div>
+                    <p class="item-desc">Express chicken burger, fries, drink</p>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Z Nuggets Meal</h4>
+                        <span class="item-price">5,79$</span>
+                    </div>
+                    <p class="item-desc">Chicken nuggets (6 pieces), fries, drink</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- STARTERZ & SIDEZ -->
+        <section id="starters" class="menu-section">
+            <h3 class="section-title">STARTERZ & SIDEZ</h3>
+            <div class="cards-container grid-2-col-mobile">
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Fries</h4>
+                        <span class="item-price">2,77$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Mozzarella Sticks</h4>
+                        <span class="item-price">5,29$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Halloumi Sticks</h4>
+                        <span class="item-price">5,39$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Chicken Crispy</h4>
+                        <span class="item-price">5,99$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Spicy Fries</h4>
+                        <span class="item-price">6,00$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Fries and Bacon</h4>
+                        <span class="item-price">6,50$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Nuggets</h4>
+                        <span class="item-price">3,99$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Fries and Cheese</h4>
+                        <span class="item-price">5,50$</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DRINKS & DIPS -->
+        <section id="drinks-dips" class="menu-section">
+            <h3 class="section-title">DIPS</h3>
+            <div class="cards-container grid-3-col">
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Melted Cheddar</h4>
+                        <span class="item-price">0,70$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Honey Mustard</h4>
+                        <span class="item-price">0,69$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Sweet BBQ</h4>
+                        <span class="item-price">0,69$</span>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="section-title mt-4">DRINKS</h3>
+            <div class="cards-container grid-2-col-mobile">
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Soft Drinks</h4>
+                        <span class="item-price">1,25$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Ice Tea</h4>
+                        <span class="item-price">1,50$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Juice</h4>
+                        <span class="item-price">1,15$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Small Juice</h4>
+                        <span class="item-price">0,55$</span>
+                    </div>
+                </div>
+                <div class="menu-card reveal">
+                    <div class="card-header">
+                        <h4 class="item-title">Water</h4>
+                        <span class="item-price">0,55$</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Floating Action Button (FAB) for WhatsApp -->
+    <a href="https://wa.me/96176377500" class="fab-whatsapp pulsing-btn" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h3 class="footer-logo">BURGER ZONE</h3>
+            <p>Crafted to Perfection</p>
+            <div class="contact-info">
+                <a href="tel:+96126542999"><i class="fas fa-phone-alt"></i> 26-542 999</a>
+                <span class="divider">|</span>
+                <a href="tel:+96176377500"><i class="fas fa-phone-alt"></i> 76-377 500</a>
+            </div>
+            <div class="social-links">
+                <a href="https://www.instagram.com/burgerzonelb?igsh=MTN5cnBqdnQzMXZ2cA==" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i> @burgerzonelb</a>
+            </div>
+            <p class="copyright">&copy; <span id="year"></span> Burger Zone. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
